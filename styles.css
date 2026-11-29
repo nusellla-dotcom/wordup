@@ -1,0 +1,272 @@
+/*
+  Student Names: Nurlankyzy Nursanat, Bidan Almunir, Sadyrkhan Merey
+  Student IDs: 240116048, 240116022, 240116040
+  Course: PED 379 — Web Programming
+  Section: 04-P
+  Assignment: Midterm 2 Project
+*/
+
+/* ---------- 1. Colors and base ---------- */
+:root {
+  --primary: #4f46e5;      /* indigo: buttons, links */
+  --primary-dark: #3730a3;
+  --bg: #f5f7ff;           /* light page background */
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --error: #dc2626;        /* red for errors */
+  --success: #16a34a;      /* green for success */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+a {
+  color: var(--primary);
+}
+
+/* ---------- 2. Header and navigation (Flexbox) ---------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background: var(--card);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav-list {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- 3. Sections ---------- */
+main section {
+  scroll-margin-top: 80px;   /* sticky header does not cover the heading */
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-top: 0;
+}
+
+.hero-img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- 4. Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+}
+
+/* ---------- 5. Search ---------- */
+.search-row {
+  display: flex;
+  gap: 8px;
+}
+
+.search-row input {
+  flex: 1;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 12px 0 4px;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.chip {
+  background: var(--card);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  border-radius: 20px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+.status {
+  color: var(--muted);
+  font-weight: bold;
+}
+
+.status.error-state {
+  color: var(--error);
+}
+
+/* Word card created by JavaScript */
+.word-card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.word-card h3 {
+  font-size: 30px;
+  margin: 0;
+}
+
+.phonetic {
+  color: var(--muted);
+}
+
+.part-of-speech {
+  color: var(--primary);
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+.example {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ---------- 6. Word Club (Grid) ---------- */
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.benefit {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.club-form {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  max-width: 500px;
+}
+
+.club-form .btn {
+  margin-top: 16px;
+}
+
+.error {
+  color: var(--error);
+  font-size: 14px;
+  margin: 4px 0 0;
+  min-height: 18px;
+}
+
+.invalid {
+  border-color: var(--error);
+}
+
+.success {
+  color: var(--success);
+  font-weight: bold;
+}
+
+/* ---------- 7. Footer ---------- */
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--text);
+  color: #ffffff;
+}
+
+/* ---------- 8. Responsive: phones and small screens ---------- */
+@media (max-width: 700px) {
+  .site-header {
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .search-row {
+    flex-direction: column;
+  }
+}
