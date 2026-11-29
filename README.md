@@ -51,7 +51,7 @@ Students can also join the **Word Club** through a form to receive a daily word 
 https://nusellla-dotcom.github.io/wordup/
 
 ## Canva design
-<Canva link>
+https://canva.link/vo19p439few0ca5 (desktop page, mobile page and style guide)
 
 ## Project structure
 ```
@@ -71,7 +71,7 @@ wordup/
 | Name | Student ID | Role | Main contributions |
 |------|------------|------|--------------------|
 | Nurlankyzy Nursanat | 240116048 | Team lead, JavaScript | `app.js`: Word Club form validation and dictionary search (`fetch`, loading / empty / error states), README, GitHub Pages |
-| Bidan Almunir | 240116022 | Design & CSS | Canva design, `styles.css`, Flexbox / Grid layout, media query, images |
+| Bidan Almunir | 240116022 | Design & CSS | `styles.css`, Flexbox / Grid layout, media query, images, checking the page against the Canva design |
 | Sadyrkhan Merey | 240116040 | HTML structure & docs | `index.html` semantic structure, labels and alt texts, `AGENTS.md`, testing |
 
 All members tested the application and can explain the whole codebase.
@@ -83,12 +83,13 @@ We used an AI assistant (Claude by Anthropic) during this project.
 - Helped us choose the topic and the API, and explained the project requirements.
 - Generated the first version of `index.html`, `styles.css` and `app.js` from our requirements list.
 - Drafted this README and `AGENTS.md`.
+- Made the Canva design (desktop layout, mobile layout, style guide) and imported it into the team lead's Canva account.
 - With the team lead's permission, operated her browser to create the repository, upload `app.js` and this README from her account, and turn on GitHub Pages.
 - Explained every part of the code to us line by line and prepared practice questions for the oral defense.
 
 **What we did ourselves**
 - Decided the final topic, content and role division.
-- Made the Canva design and compared it with the implemented page.
+- Compared the Canva design with the implemented page.
 - Reviewed and tested the code (desktop and mobile, valid and invalid form data, existing and non-existing words, offline mode).
 - Merey and Almunir uploaded their parts (`index.html`, `AGENTS.md`, `styles.css`, images) from their own GitHub accounts.
 
