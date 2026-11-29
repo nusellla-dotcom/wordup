@@ -1,0 +1,125 @@
+<!--
+  Student Names: Nurlankyzy Nursanat, Bidan Almunir, Sadyrkhan Merey
+  Student IDs: 240116048, 240116022, 240116040
+  Course: PED 379 — Web Programming
+  Section: 04-P
+  Assignment: Midterm 2 Project
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordUp — Learn English Words</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header with logo and navigation -->
+  <header class="site-header">
+    <a href="#home" class="logo">
+      <img src="assets/images/logo.svg" alt="WordUp logo: an open book with the letter W" width="40" height="40">
+      <span>WordUp</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#search">Dictionary</a></li>
+        <li><a href="#club">Word Club</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: first screen -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Learn one new English word every day</h1>
+        <p>WordUp helps SDU students find meanings, examples and pronunciation of English words.</p>
+        <a href="#search" class="btn">Start searching</a>
+      </div>
+      <img src="assets/images/hero.svg" alt="A student reading a book next to word cards" class="hero-img" width="320" height="240">
+    </section>
+
+    <!-- Part 1: Dictionary search (REST API) -->
+    <section id="search" class="search-section">
+      <h2>Dictionary</h2>
+      <form id="search-form" class="search-form" novalidate>
+        <label for="word-input">English word</label>
+        <div class="search-row">
+          <input type="text" id="word-input" name="word" placeholder="e.g. knowledge">
+          <button type="submit" class="btn">Search</button>
+        </div>
+      </form>
+
+      <div class="chips">
+        <span>Try:</span>
+        <button type="button" class="chip">curious</button>
+        <button type="button" class="chip">improve</button>
+        <button type="button" class="chip">network</button>
+      </div>
+
+      <!-- Loading / empty / error messages appear here -->
+      <p id="status" class="status" role="status"></p>
+      <!-- The word card is created here by JavaScript -->
+      <div id="result"></div>
+    </section>
+
+    <!-- Part 2: Word Club form (client-side validation) -->
+    <section id="club" class="club-section">
+      <h2>Join the Word Club</h2>
+
+      <div class="benefits">
+        <article class="benefit">
+          <h3>📅 Daily word</h3>
+          <p>Get one useful word with an example every day.</p>
+        </article>
+        <article class="benefit">
+          <h3>🎯 Your level</h3>
+          <p>Words are chosen for your English level.</p>
+        </article>
+        <article class="benefit">
+          <h3>🤝 Study together</h3>
+          <p>Meet other students once a week.</p>
+        </article>
+      </div>
+
+      <form id="club-form" class="club-form" novalidate>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name">
+        <p class="error" id="name-error"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="name@sdu.edu.kz">
+        <p class="error" id="email-error"></p>
+
+        <label for="level">English level</label>
+        <select id="level" name="level">
+          <option value="">-- choose your level --</option>
+          <option value="A2">A2 Elementary</option>
+          <option value="B1">B1 Intermediate</option>
+          <option value="B2">B2 Upper-Intermediate</option>
+          <option value="C1">C1 Advanced</option>
+        </select>
+        <p class="error" id="level-error"></p>
+
+        <button type="submit" class="btn">Join</button>
+        <p id="success" class="success" hidden></p>
+      </form>
+    </section>
+
+    <!-- About the project -->
+    <section id="about" class="about-section">
+      <h2>About</h2>
+      <p>WordUp is a Midterm 2 project for PED 379 Web Programming. Word data comes from the free
+        <a href="https://dictionaryapi.dev/" target="_blank" rel="noopener">Free Dictionary API</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 WordUp · Nursanat, Almunir, Merey · SDU</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
