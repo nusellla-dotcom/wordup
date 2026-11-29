@@ -77,20 +77,25 @@ wordup/
 All members tested the application and can explain the whole codebase.
 
 ## AI disclosure
-We used an AI assistant (Claude by Anthropic) during this project.
+We used an AI assistant as a coding assistant during this project.
 
 **What the AI did**
-- Helped us choose the topic and the API, and explained the project requirements.
-- Generated the first version of `index.html`, `styles.css` and `app.js` from our requirements list.
+- Recommended possible topics and the API (Free Dictionary API).
+- Wrote `index.html`, `styles.css` and `app.js` from prompts by Nursanat, Merey and Almunir
+  (our requirements: topic, sections, form fields, validation rules, API states).
 - Drafted this README and `AGENTS.md`.
-- Made the Canva design (desktop layout, mobile layout, style guide) and imported it into the team lead's Canva account.
-- With the team lead's permission, operated her browser to create the repository, upload `app.js` and this README from her account, and turn on GitHub Pages.
-- Explained every part of the code to us line by line and prepared practice questions for the oral defense.
+- Made the Canva design (desktop page, mobile page, style guide).
+- Explained every part of the code to us line by line and prepared questions for the oral defense.
 
-**What we did ourselves**
+**What we did**
 - Decided the final topic, content and role division.
-- Compared the Canva design with the implemented page.
-- Reviewed and tested the code (desktop and mobile, valid and invalid form data, existing and non-existing words, offline mode).
-- Merey and Almunir uploaded their parts (`index.html`, `AGENTS.md`, `styles.css`, images) from their own GitHub accounts.
+- Reviewed and tested the code made by the AI: valid and invalid form data,
+  existing and non-existing words, mobile view, no Internet connection.
+- Studied the whole code so that each of us can explain and change it.
+- Almunir uploaded `styles.css` and the images.
+- Merey uploaded `index.html` and `AGENTS.md`.
+- Nursanat created the repository, uploaded `app.js` and `README.md` and turned on
+  GitHub Pages with the help of the AI (the AI assistant did these steps in her browser
+  with her permission).
 
-We reviewed all AI-generated code, tested it, and we are able to explain and modify every line.
+We take full responsibility for the submitted code and can explain every line of it.
