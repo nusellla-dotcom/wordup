@@ -67,6 +67,17 @@ wordup/
         └── hero.svg
 ```
 
+## Testing
+| Test | Expected result | Result |
+|------|-----------------|--------|
+| Submit empty Word Club form | 3 red error messages | ✅ |
+| Name "A", email "bad@x" | Name and email format errors | ✅ |
+| Valid name, email and level | Green success message, form resets | ✅ |
+| Search "curious" | Word card with meaning and example | ✅ |
+| Search "asdfgh" | "No results" message (empty state) | ✅ |
+| DevTools → Network → Offline, then search | Red error message | ✅ |
+| Phone width (375px) | One column layout, no horizontal scroll | ✅ |
+
 ## Team and roles
 | Name | Student ID | Role | Main contributions |
 |------|------------|------|--------------------|
