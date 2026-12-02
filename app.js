@@ -184,6 +184,14 @@ searchForm.addEventListener('submit', function (event) {
     resultBox.innerHTML = '';
     return;
   }
+
+  // Only English letters, spaces and hyphens are allowed
+  if (!/^[a-zA-Z\s-]+$/.test(word)) {
+    setStatus('Please use English letters only.', true);
+    resultBox.innerHTML = '';
+    return;
+  }
+  
   searchWord(word);
 });
 
