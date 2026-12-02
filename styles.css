@@ -166,6 +166,11 @@ label {
   cursor: pointer;
 }
 
+.chip:hover {
+  background: var(--primary);
+  color: #ffffff;
+}
+
 .status {
   color: var(--muted);
   font-weight: bold;
