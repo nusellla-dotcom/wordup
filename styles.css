@@ -145,6 +145,7 @@ label {
 
 .chips {
   display: flex;
+  flex-wrap: wrap;           /* chips go to a new line on small screens */
   gap: 8px;
   align-items: center;
   margin-top: 12px;
