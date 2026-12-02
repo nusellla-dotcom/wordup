@@ -137,6 +137,12 @@ select {
   border-radius: 8px;
 }
 
+input:focus,
+select:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
 label {
   display: block;
   font-weight: bold;
