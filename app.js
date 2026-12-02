@@ -139,8 +139,10 @@ function showWord(entry) {
   }
 
   // Pronunciation audio (only if the API has one)
-  const withAudio = entry.phonetics.find(function (p) {
-    return p.audio !== '';
+  // Some items have no "audio" field at all, so we check that audio is not empty
+  const phonetics = entry.phonetics || [];
+  const withAudio = phonetics.find(function (p) {
+    return p.audio;
   });
   if (withAudio) {
     const audio = document.createElement('audio');
