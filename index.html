@@ -86,15 +86,15 @@
 
       <form id="club-form" class="club-form" novalidate>
         <label for="name">Full name</label>
-        <input type="text" id="name" name="name">
+        <input type="text" id="name" name="name" aria-describedby="name-error">
         <p class="error" id="name-error"></p>
 
         <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="name@sdu.edu.kz">
+        <input type="email" id="email" name="email" placeholder="name@sdu.edu.kz" aria-describedby="email-error">
         <p class="error" id="email-error"></p>
 
         <label for="level">English level</label>
-        <select id="level" name="level">
+        <select id="level" name="level" aria-describedby="level-error">
           <option value="">-- choose your level --</option>
           <option value="A2">A2 Elementary</option>
           <option value="B1">B1 Intermediate</option>
